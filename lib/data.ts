@@ -8,6 +8,7 @@ import winsorScreenshot1 from '@/public/winsor-screenshot-1.jpg';
 import protfolioScreenshot1 from '@/public/protfolio-review-screenshot.png';
 import holidayRentalPlaceholder from '@/public/hero-2-sieben-giepfel-blick.png';
 import akCrystalCleanHomepage from '@/public/ak-crystal-clean-wide2.png';
+import apicCommunityMap from '@/public/apic-community-map.jpg';
 // import holidayRentalPlaceholder from '@/public/picture-of-me-and-the-client-cropped-3.jpeg';
 // import holidayRentalPlaceholder from '@/public/picture-of-me-and-the-clientcropped-2.jpeg';
 
@@ -157,6 +158,22 @@ export const experiencesData = [
 ] as const;
 
 export const projectsData = [
+	{
+		title: 'Social Holiday Platform',
+		description:
+			'Delivered a platform for 73 homeowners including a shared scheduler, map and AI-assisted admin tools.',
+		tags: [
+			'Next.js',
+			'AI',
+			'Google Maps',
+			'TypeScript',
+			'PostgreSQL',
+			'Auth'
+		],
+		imageUrl: apicCommunityMap,
+		link: 'https://apic.community/',
+		linkText: 'open live site'
+	},
 {
 	title: 'CMS Marketing Site for Cleaning SME',
 	description:
