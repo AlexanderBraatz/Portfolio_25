@@ -100,18 +100,18 @@ export default function Intro() {
 					href="#contact"
 					className="transform-gpu group bg-gray-900 text-white px-7 py-3 flex items-center gap-2 rounded-full outline-none focus:scale-110 hover:scale-110 hover:bg-gray-950 active:scale-105 transition"
 				>
-					Contact me here{' '}
+					Contact me{' '}
 					<ArrowRightIcon className="opacity-70 group-hover:translate-x-1 transition" />
 				</Link>
 
-				<a
+				{/* <a
 					className="transform-gpu group bg-white px-7 py-3 flex items-center gap-2 rounded-full outline-none focus:scale-110 hover:scale-110 active:scale-105 transition cursor-pointer borderBlack"
 					href="/CV_Alexander_Braatz_2025.pdf"
 					download
 				>
 					Download CV{' '}
 					<HiDownloadIcon className="opacity-60 group-hover:translate-y-1 transition" />
-				</a>
+				</a> */}
 				<div className="flex flex-row gap-2">
 					<a
 						className="transform-gpu bg-white w-[56px] p-4 text-gray-700 flex items-center justify-center gap-2 rounded-full  outline-none focus:scale-[1.15] hover:scale-[1.15] hover:text-gray-950 active:scale-105 transition cursor-pointer borderBlack"
