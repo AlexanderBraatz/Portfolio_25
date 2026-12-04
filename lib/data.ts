@@ -180,7 +180,7 @@ export const projectsData = [
 		'Built editable Next.js marketing site with TinaCMS-backed content and a Vercel deployment workflow.',
 	tags: [
 		'Next.js',
-		'TinaCMS',
+		// 'TinaCMS',
 		'API Routes',
 		'Tailwind',
 		'Vercel',
@@ -208,8 +208,8 @@ export const projectsData = [
 		'TypeScript',
 		'PostgreSQL',
 		'Auth',
-		'Image Storage',
-		'Shadcn'
+		// 'Image Storage',
+		// 'Shadcn'
 	],
 	imageUrl: protfolioScreenshot1,
 	link: 'https://alexanderbraatz.com/#reviews',
